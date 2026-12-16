@@ -8,7 +8,7 @@ Maps to outline Week 5 "Multiprocessing for Parallel Processing" + CLO-1, CLO-2,
 - DONE: proposal `PDC_Project_Proposal.pdf` (5 pages) and deck `PDC_Project_Presentation.pptx` (12 slides, speaker notes).
 - DONE 2026-12-16: project code + tests + real results (`results/`, numbers in `README.md`).
 - Title page blanks still to fill by hand: roll numbers, "Submitted to" (instructor), submission date.
-- NEXT: add a real results slide to the deck and write the final report (only on user go). Folder is not a git repo yet.
+- NEXT: add a real results slide to the deck and write the final report (only on user go). Git repo: private https://github.com/ChestPiece/pdc-project (branch main, pushed 2026-12-16).
 
 ## How to run the project
 Open a terminal in the `pdc-project` folder, then:
